@@ -1,0 +1,21 @@
+# Python virtual environment
+venv/
+.venv/
+
+# Cached stock market data
+price_cache/
+
+# Python generated files
+__pycache__/
+*.pyc
+
+# Environment variables and secrets
+.env
+
+# Editor settings
+.vscode/
+.idea/
+
+# Operating system files
+Thumbs.db
+.DS_Store
